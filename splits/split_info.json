@@ -1,0 +1,85 @@
+{
+  "created": "2026-12-11T12:56:08",
+  "seed": 42,
+  "fractions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "trials": 50000,
+  "min_minutes": 1.0,
+  "excluded": {
+    "mitdb": [
+      "102",
+      "104",
+      "107",
+      "217"
+    ],
+    "afdb": [
+      "00735",
+      "03665"
+    ],
+    "vfdb": []
+  },
+  "patient_groups": {
+    "mitdb": [
+      [
+        "201",
+        "202"
+      ]
+    ]
+  },
+  "class_map": {
+    "mitdb": {
+      "(N": "NORMAL",
+      "(AFIB": "AF",
+      "(AFL": "AF",
+      "(VFL": "VF",
+      "(VT": "VT",
+      "(AB": "OTHER",
+      "(B": "OTHER",
+      "(BII": "OTHER",
+      "(IVR": "OTHER",
+      "(NOD": "OTHER",
+      "(P": "OTHER",
+      "(PREX": "OTHER",
+      "(SBR": "OTHER",
+      "(SVTA": "OTHER",
+      "(T": "OTHER"
+    },
+    "afdb": {
+      "(N": "NORMAL",
+      "(AFIB": "AF",
+      "(AFL": "AF",
+      "(J": "OTHER"
+    },
+    "vfdb": {
+      "(N": "NORMAL",
+      "(NSR": "NORMAL",
+      "(AFIB": "AF",
+      "(AF": "AF",
+      "(AFL": "AF",
+      "(VF": "VF",
+      "(VFIB": "VF",
+      "(VFL": "VF",
+      "(VT": "VT",
+      "(NOISE": "NOISY",
+      "(ASYS": "OTHER",
+      "(B": "OTHER",
+      "(BI": "OTHER",
+      "(BII": "OTHER",
+      "(HGEA": "OTHER",
+      "(NOD": "OTHER",
+      "(PM": "OTHER",
+      "(SBR": "OTHER",
+      "(SVTA": "OTHER",
+      "(VER": "OTHER"
+    }
+  },
+  "scores": {
+    "mitdb": 0.14438162136170424,
+    "afdb": 0.03924315588837917,
+    "vfdb": 0.07637093415851935
+  },
+  "wfdb_version": "5.17.0"
+}
