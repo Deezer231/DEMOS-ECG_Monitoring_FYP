@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+afdb_*/
+replay*.txt
+smoke_test.py

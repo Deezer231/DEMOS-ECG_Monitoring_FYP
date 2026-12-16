@@ -1,0 +1,5 @@
+Copy the model file train_afdb.py saved into this folder:
+
+    afdb_xqrs-window_9clues\model\forest_nohr.npz   ->   service\model\forest_nohr.npz
+
+The container needs it. If it is missing, the build fails at the smoke test on purpose.
